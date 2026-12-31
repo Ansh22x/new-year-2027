@@ -1,0 +1,106 @@
+:root {
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  /* Type scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5625rem;
+  --text-2xl: 1.953rem;
+  --text-3xl: 2.441rem;
+  --text-display-s: clamp(2rem, 3.6vw + 0.5rem, 3.5rem);
+  --text-display: clamp(2.65rem, 5.2vw + 0.75rem, 5rem);
+  --text-section: clamp(1.95rem, 2.4vw + 0.9rem, 3.25rem);
+  --text-title: clamp(1.25rem, 0.7vw + 0.95rem, 1.625rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.3125rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --dur-ambient: 14s;
+
+  /* Layout */
+  --container: 1440px;
+  --measure: 1080px;
+  --gutter: 64px;
+  --gap-columns: 32px;
+  --section-gap-s: 120px;
+  --section-gap: 144px;
+  --section-gap-l: 176px;
+
+  /* Layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Palette: Warm white, cream, deep plum-ink, soft rose-pink lighting */
+  --color-paper: oklch(97.6% 0.008 32);
+  --color-paper-2: oklch(95.4% 0.014 22);
+  --color-paper-3: oklch(92.6% 0.024 14);
+  --color-card: oklch(98.6% 0.005 30);
+  --color-ink: oklch(22% 0.022 12);
+  --color-ink-2: oklch(36% 0.022 12);
+  --color-muted: oklch(49% 0.024 12);
+  --color-rule: oklch(86% 0.022 18);
+  --color-rule-strong: oklch(78% 0.035 14);
+
+  /* Accent: Romantic rose with high-contrast cream ink */
+  --color-accent: oklch(52% 0.165 6);
+  --color-accent-hover: oklch(46% 0.175 6);
+  --color-accent-active: oklch(41% 0.17 6);
+  --color-accent-ink: oklch(98.5% 0.006 25);
+  --color-focus: oklch(52% 0.19 6);
+
+  /* Soft pink lighting & fireworks tokens */
+  --color-blush: oklch(91% 0.048 12);
+  --color-pink-glow: oklch(84% 0.088 8);
+  --color-pink-spark: oklch(72% 0.135 2);
+  --color-rose-petal: oklch(78% 0.105 356);
+  --color-champagne: oklch(88% 0.045 68);
+  --color-bokeh-core: oklch(99% 0.015 15 / 0.78);
+  --color-shimmer: oklch(99% 0.01 15 / 0.45);
+  --color-overlay: oklch(22% 0.022 12 / 0.72);
+  --color-glass: oklch(97.8% 0.01 24 / 0.84);
+  --color-shadow-soft: oklch(30% 0.03 10 / 0.09);
+  --color-shadow-polaroid: oklch(26% 0.028 10 / 0.13);
+  --color-shadow-modal: oklch(15% 0.02 10 / 0.35);
+
+  /* Status */
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(50% 0.12 150);
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-outlier: var(--font-display);
+  --tracking-display: -0.02em;
+
+  /* Geometry */
+  --radius-card: 6px;
+  --radius-polaroid: 3px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: 0 12px 32px var(--color-shadow-soft);
+  --shadow-polaroid: 0 14px 30px var(--color-shadow-polaroid);
+  --shadow-button: 0 8px 20px oklch(52% 0.165 6 / 0.24);
+}
